@@ -58,8 +58,8 @@ export default function Home() {
             <Image
               src="/assets/prewedding-home.png"
               alt="Picture of the author"
-              layout="fill"
-              objectFit="cover"
+              fill
+              style={{ objectFit: 'cover' }}
               quality={100}
               loading="lazy"
             />
@@ -142,7 +142,7 @@ export default function Home() {
               alt="Picture of the author"
               width={500}
               height={500}
-              objectFit="cover"
+              style={{ objectFit: 'cover' }}
               quality={100}
               loading="lazy"
             />
@@ -153,7 +153,7 @@ export default function Home() {
               alt="Picture of the author"
               width={500}
               height={500}
-              objectFit="cover"
+              style={{ objectFit: 'cover' }}
               quality={100}
               loading="lazy"
             />
@@ -164,7 +164,7 @@ export default function Home() {
               alt="Picture of the author"
               width={500}
               height={500}
-              objectFit="cover"
+              style={{ objectFit: 'cover' }}
               quality={100}
               loading="lazy"
             />
@@ -175,7 +175,7 @@ export default function Home() {
               alt="Picture of the author"
               width={500}
               height={500}
-              objectFit="cover"
+              style={{ objectFit: 'cover' }}
               quality={100}
               loading="lazy"
             />
@@ -184,8 +184,8 @@ export default function Home() {
             <Image
               src="/assets/gallery-mobile/photo-5.png"
               alt="Picture of the author"
-              layout="fill"
-              objectFit="cover"
+              fill
+              style={{ objectFit: 'cover' }}
               quality={100}
               loading="lazy"
             />
