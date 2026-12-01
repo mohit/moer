@@ -61,6 +61,7 @@ export default function Home() {
               layout="fill"
               objectFit="cover"
               quality={100}
+              unoptimized
               loading="lazy"
             />
           </div>
@@ -144,6 +145,7 @@ export default function Home() {
               height={500}
               objectFit="cover"
               quality={100}
+              unoptimized
               loading="lazy"
             />
           </div>
@@ -155,6 +157,7 @@ export default function Home() {
               height={500}
               objectFit="cover"
               quality={100}
+              unoptimized
               loading="lazy"
             />
           </div>
@@ -166,6 +169,7 @@ export default function Home() {
               height={500}
               objectFit="cover"
               quality={100}
+              unoptimized
               loading="lazy"
             />
           </div>
@@ -177,6 +181,7 @@ export default function Home() {
               height={500}
               objectFit="cover"
               quality={100}
+              unoptimized
               loading="lazy"
             />
           </div>
@@ -187,6 +192,7 @@ export default function Home() {
               layout="fill"
               objectFit="cover"
               quality={100}
+              unoptimized
               loading="lazy"
             />
           </div>
